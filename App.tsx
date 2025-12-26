@@ -34,7 +34,7 @@ const App: React.FC = () => {
     {
       company: "Dinas Pariwisata & Kebudayaan Kab. Lamongan",
       role: "Magang - Web & Digital Content",
-      period: "Jan 2024 – Feb 2025",
+      period: "Jan 2024 – Feb 2024",
       descriptions: [
         "Mengelola website resmi Lamongan Tourism, memastikan informasi wisata selalu mutakhir.",
         "Melakukan update basis data destinasi dan koordinasi konten media sosial instansi.",
