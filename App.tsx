@@ -286,10 +286,10 @@ const App: React.FC = () => {
                 </div>
                 <div className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm space-y-4">
                   {[
-                    { name: "Junior Web Programming (BNSP)", year: "2023", icon: <Award size={18} className="text-green-500" /> },
-                    { name: "Office Basic (BNSP)", year: "2023", icon: <CheckCircle2 size={18} className="text-blue-500" /> },
+                    { name: "Junior Web Programming (BNSP)", year: "2024", icon: <Award size={18} className="text-green-500" /> },
+                    { name: "Office Basic (BNSP)", year: "2025", icon: <CheckCircle2 size={18} className="text-blue-500" /> },
                     { name: "Bootcamp Front-End (Maxy)", year: "2023", icon: <Code size={18} className="text-purple-500" /> },
-                    { name: "English Proficiency Test (477)", year: "2023", icon: <Smartphone size={18} className="text-orange-500" /> }
+                    { name: "English Proficiency Test (477)", year: "2024", icon: <Smartphone size={18} className="text-orange-500" /> }
                   ].map((cert, i) => (
                     <div key={i} className="flex items-center justify-between group">
                       <div className="flex items-center gap-3">
